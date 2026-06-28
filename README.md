@@ -2,7 +2,7 @@
 
 Name: Chimreigh Caraan
 Section: 1CPE-A
-Couse: CPP102-Programming Logic and Design
+Course: CPP102-Programming Logic and Design
 Activity Title: Introduction to Python, Git, and Github
 
 ## Reflection
